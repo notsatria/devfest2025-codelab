@@ -60,4 +60,8 @@ dependencies {
     // [State in ViewModel]
     // TODO 24: Tambahkan dependency lifecycle-viewmodel-compose
 //    implementation(libs.androidx.lifecycle.viewmodel.compose)
+
+    // Media3 ExoPlayer
+    implementation(libs.androidx.media3.exoplayer)
+    implementation(libs.androidx.media3.ui)
 }
