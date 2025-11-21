@@ -9,15 +9,15 @@ import androidx.compose.ui.Modifier
 
 // [Composing State]
 // TODO 2: Panggil WaterCounter di dalam WellnessScreen
-/*
-@Composable
-fun WellnessScreen(modifier: Modifier = Modifier) {
-   WaterCounter(modifier)
-}
- */
+// Uncomment kode di bawah ini untuk melihat hasilnya
+//@Composable
+//fun WellnessScreen(modifier: Modifier = Modifier) {
+//   WaterCounter(modifier)
+//}
 
 // [State Hoisting]
 // TODO 13: WellnessScreen menampilkan StatefulCounter
+// Uncomment kode di bawah ini dan comment kode di atas untuk melihat hasilnya
 //@Composable
 //fun WellnessScreen(modifier: Modifier = Modifier) {
 //    StatefulCounter(modifier)
@@ -26,6 +26,7 @@ fun WellnessScreen(modifier: Modifier = Modifier) {
 // [Work with list and State Hoisting]
 // TODO 19: Tambahkan WellnessTasksList di dalam WellnessScreen
 // Coba untuk check beberapa item di dalam list, lalu scroll ke atas dan ke bawah untuk melihat apakah state checkbox tetap terjaga
+// Uncomment kode di bawah ini dan comment kode di atas untuk melihat hasilnya
 //@Composable
 //fun WellnessScreen(modifier: Modifier = Modifier) {
 //    Column(modifier = modifier) {
@@ -36,6 +37,7 @@ fun WellnessScreen(modifier: Modifier = Modifier) {
 
 // [Observable State and MutableStateList]
 // TODO 21: Gunakan remember dan toMutableStateList untuk membuat list tugas yang dapat diobservasi di dalam WellnessScreen
+// Uncomment kode di bawah ini dan comment kode di atas untuk melihat hasilnya
 //@Composable
 //fun WellnessScreen(modifier: Modifier = Modifier) {
 //    Column(modifier = modifier) {
@@ -49,7 +51,8 @@ fun WellnessScreen(modifier: Modifier = Modifier) {
 //private fun getWellnessTasks() = List(30) { i -> WellnessTask(i, "Task # $i") }
 
 // [State in ViewModel]
-// TODO 25: Gunakan WellnessViewModel di dalam WellnessScreen untuk mendapatkan daftar tugas dan mengelola event penghapusan tugas
+// TODO 26: Gunakan WellnessViewModel di dalam WellnessScreen untuk mendapatkan daftar tugas dan mengelola event penghapusan tugas
+// Uncomment kode di bawah ini dan comment kode di atas untuk melihat hasilnya
 //@Composable
 //fun WellnessScreen(
 //    modifier: Modifier = Modifier,
@@ -65,7 +68,8 @@ fun WellnessScreen(modifier: Modifier = Modifier) {
 //}
 
 // [Updating State in ViewModel]
-// TODO 28: Tambahkan pengelolaan perubahan status checked pada tugas di dalam Wellness
+// TODO 29: Tambahkan pengelolaan perubahan status checked pada tugas di dalam Wellness
+// Uncomment kode di bawah ini dan comment kode di atas untuk melihat hasilnya
 //@Composable
 //fun WellnessScreen(
 //    modifier: Modifier = Modifier,

@@ -158,7 +158,6 @@ fun VideoItem(modifier: Modifier = Modifier, player: ExoPlayer, isVisible: Boole
                                 wasLongPress = false
                             } else {
                                 if (videoState == VideoState.READY) {
-                                    // TODO 18: Event handler update multiple states atomically
                                     // Pattern: Single event triggers multiple state changes
                                     if (player.isPlaying) {
                                         player.pause()
@@ -179,7 +178,6 @@ fun VideoItem(modifier: Modifier = Modifier, player: ExoPlayer, isVisible: Boole
                                         awaitRelease() // Tunggu jari diangkat
                                     }
                                 } catch (e: TimeoutCancellationException) {
-                                    // TODO 19: Long press event - enable fast forward state
                                     isFastForwarding = true
                                     wasLongPress = true
                                     player.setPlaybackSpeed(2.0f)

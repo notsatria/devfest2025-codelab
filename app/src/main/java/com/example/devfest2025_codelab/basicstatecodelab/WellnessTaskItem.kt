@@ -20,6 +20,7 @@ import androidx.compose.ui.unit.dp
 
 // [Composing State]
 // TODO 8: Buatlah composable WellnessTaskItem yang menampilkan nama tugas, checkbox, dan tombol hapus
+// Uncomment kode di bawah ini untuk melihat hasilnya
 //@Composable
 //fun WellnessTaskItem(
 //    taskName: String,
@@ -41,6 +42,7 @@ import androidx.compose.ui.unit.dp
 
 // [Work with list and State Hoisting]
 // TODO 15: Tambahkan Checkbox untuk menandai tugas telah selesai
+// Uncomment kode di bawah ini dan comment kode di atas untuk melihat hasilnya
 //@Composable
 //fun WellnessTaskItem(
 //    taskName: String,
@@ -70,9 +72,11 @@ import androidx.compose.ui.unit.dp
 
 // [Work with list and State Hoisting]
 // TODO 16: Buatlah versi Stateful dari WellnessTaskItem untuk mengelola state checkbox secara internal
+// Uncomment kode di bawah ini dan biarkan kode di atas untuk melihat hasilnya
 //@Composable
 //fun WellnessTaskItem(taskName: String, modifier: Modifier = Modifier) {
 //// TODO 20: Ubah ke rememberSavable
+//// Cek configuration change dengan merotasi layar, state checkbox akan tetap terjaga
 //    var checkedState by remember { mutableStateOf(false) }
 //
 //    WellnessTaskItem(
@@ -86,6 +90,7 @@ import androidx.compose.ui.unit.dp
 
 // [Observable State and MutableStateList]
 // TODO 23: Tambahkan parameter onClose ke dalam versi Stateful dari WellnessTaskItem
+// Uncommenct kode di bawah ini dan biarkan kode di atas untuk melihat hasilnya
 //@Composable
 //fun WellnessTaskItem(
 //    taskName: String, onClose: () -> Unit, modifier: Modifier = Modifier
@@ -102,7 +107,8 @@ import androidx.compose.ui.unit.dp
 //}
 
 // [State in ViewModel]
-// TODO 30: Gunakan versi stateless dari WellnessTaskItem di dalam WellnessTasksList
+// TODO 31: Gunakan versi stateless dari WellnessTaskItem di dalam WellnessTasksList
+// Uncomment kode di bawah ini dan comment kode di atas untuk melihat hasilnya
 //@Composable
 //fun WellnessTaskItem(
 //    taskName: String,

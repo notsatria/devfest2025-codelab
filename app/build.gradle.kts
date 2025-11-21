@@ -58,7 +58,7 @@ dependencies {
     debugImplementation(libs.androidx.ui.test.manifest)
 
     // [State in ViewModel]
-    // TODO 24: Tambahkan dependency lifecycle-viewmodel-compose
+    // TODO 25: Tambahkan dependency lifecycle-viewmodel-compose
 //    implementation(libs.androidx.lifecycle.viewmodel.compose)
 
     // Media3 ExoPlayer

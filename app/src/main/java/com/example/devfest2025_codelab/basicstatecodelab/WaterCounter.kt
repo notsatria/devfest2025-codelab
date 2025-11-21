@@ -18,6 +18,7 @@ import androidx.compose.ui.unit.dp
 
 // [Composing State]
 // TODO 1: Buatlah WaterCounter yang dapat menyimpan state jumlah gelas air yang diminum
+// Uncomment kode di bawah ini untuk melihat hasilnya
 //@Composable
 //fun WaterCounter(modifier: Modifier = Modifier) {
 //    val count = 0
@@ -29,6 +30,7 @@ import androidx.compose.ui.unit.dp
 
 // [Composing State]
 // TODO 4: Tambahkan event pada Button untuk menambah jumlah gelas air yang diminum
+// Uncomment kode di bawah ini dan comment kode di atas untuk melihat hasilnya
 //@Composable
 //fun WaterCounter(modifier: Modifier = Modifier) {
 //    Column(modifier = modifier.padding(16.dp)) {
@@ -42,6 +44,7 @@ import androidx.compose.ui.unit.dp
 
 // [Composing State]
 // TODO 5: Buat state menjadi reactive
+// Uncomment kode di bawah ini dan comment kode di atas untuk melihat hasilnya
 //@Composable
 //fun WaterCounter(modifier: Modifier = Modifier) {
 //    Column(modifier = modifier.padding(16.dp)) {
@@ -57,6 +60,7 @@ import androidx.compose.ui.unit.dp
 
 // [Composing State]
 // TODO 6: Gunakan remember untuk menyimpan state agar tidak hilang saat recomposition
+// Uncomment kode di bawah ini dan comment kode di atas untuk melihat hasilnya
 //@Composable
 //fun WaterCounter(modifier: Modifier = Modifier) {
 //    Column(modifier = modifier.padding(16.dp)) {
@@ -69,6 +73,7 @@ import androidx.compose.ui.unit.dp
 //}
 
 // TODO 6.5: Gunakan delegated property untuk menyederhanakan akses state
+// Uncomment kode di bawah ini dan comment kode di atas untuk melihat hasilnya
 //@Composable
 //fun WaterCounter(modifier: Modifier = Modifier) {
 //    Column(modifier = modifier.padding(16.dp)) {
@@ -82,6 +87,7 @@ import androidx.compose.ui.unit.dp
 
 // [Composing State]
 // TODO 7: Membuat state driven UI dengan conditional
+// Uncomment kode di bawah ini dan comment kode di atas untuk melihat hasilnya
 //@Composable
 //fun WaterCounter(modifier: Modifier = Modifier) {
 //    Column(modifier = modifier.padding(16.dp)) {
@@ -100,6 +106,7 @@ import androidx.compose.ui.unit.dp
 
 // [Composing State]
 // TODO 9: Tambahkan WellnessTaskItem ke dalam WaterCounter saat count > 0 & Tambahkan tombol untuk mereset count
+// Uncomment kode di bawah ini dan comment kode di atas untuk melihat hasilnya
 //@Composable
 //fun WaterCounter(modifier: Modifier = Modifier) {
 //    Column(modifier = modifier.padding(16.dp)) {
@@ -131,6 +138,7 @@ import androidx.compose.ui.unit.dp
 // [State Persistence]
 // TODO 10: Kembalikan WaterCounter ke bentuk semula, coba rotate layar dan lihat apa yang terjadi
 // Setelah itu, ubah remember menjadi rememberSaveable pada count dan showTask
+// Uncomment kode di bawah ini dan comment kode di atas untuk melihat hasilnya
 //@Composable
 //fun WaterCounter(modifier: Modifier = Modifier) {
 //    Column(modifier = modifier.padding(16.dp)) {
@@ -146,6 +154,7 @@ import androidx.compose.ui.unit.dp
 
 // [State Hoisting]
 // TODO 11: Buat WaterCounter menjadi stateless dengan mengangkat state ke atas
+// Uncomment kode di bawah ini dan comment kode di atas untuk melihat hasilnya
 //@Composable
 //fun StatelessCounter(count: Int, onIncrement: () -> Unit, modifier: Modifier = Modifier) {
 //    Column(modifier = modifier.padding(16.dp)) {
@@ -160,6 +169,7 @@ import androidx.compose.ui.unit.dp
 
 // [State Hoisting]
 // TODO 12: Bandingkan dengan WaterCounter yang stateful
+// Uncomment kode di bawah ini dan comment kode di atas untuk melihat hasilnya
 //@Composable
 //fun StatefulCounter(modifier: Modifier = Modifier) {
 //    var count by rememberSaveable { mutableStateOf(0) }
@@ -168,6 +178,7 @@ import androidx.compose.ui.unit.dp
 
 // [State Hoisting]
 // TODO 14: Buat StatelessCounter ke dalam StatefulCounter dan sekarang menjadi reusable
+// Uncomment kode di bawah ini dan comment kode di atas untuk melihat hasilnya
 //@Composable
 //fun StatefulCounter() {
 //    var waterCount by remember { mutableStateOf(0) }
