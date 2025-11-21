@@ -22,6 +22,7 @@ class MainActivity : ComponentActivity() {
                 ) {
                     // TODO 3 Panggil WellnessScreen di sini
 //                    WellnessScreen()
+                    // FeedScreen()
                 }
             }
         }
