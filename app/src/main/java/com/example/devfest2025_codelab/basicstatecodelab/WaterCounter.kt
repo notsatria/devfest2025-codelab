@@ -68,6 +68,18 @@ import androidx.compose.ui.unit.dp
 //    }
 //}
 
+// TODO 6.5: Gunakan delegated property untuk menyederhanakan akses state
+//@Composable
+//fun WaterCounter(modifier: Modifier = Modifier) {
+//    Column(modifier = modifier.padding(16.dp)) {
+//        var count: MutableState<Int> by remember { mutableStateOf(0) }
+//        Text("You've had ${count.value} glasses.")
+//        Button(onClick = { count.value++ }, Modifier.padding(top = 8.dp)) {
+//            Text("Add one")
+//        }
+//    }
+//}
+
 // [Composing State]
 // TODO 7: Membuat state driven UI dengan conditional
 //@Composable
